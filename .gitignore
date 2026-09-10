@@ -8,3 +8,21 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/
+
+# Model checkpoints
+checkpoints/
+
+# Generated results
+results/
+
+# Generated figures
+figures/
+
+# macOS
+.DS_Store
